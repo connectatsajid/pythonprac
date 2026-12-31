@@ -5,352 +5,352 @@ Date:
 Period:
 
                          State Capitals Quiz (Form 13)                          
-1. What is the capital of New York?
-Anskey: Albany
-A. Albany
-B. Bismarck
-C. Salem
+1. What is the capital of Texas?
+Anskey: Austin
+A. Juneau
+B. Austin
+C. Topeka
+D. Annapolis
+
+2. What is the capital of Alaska?
+Anskey: Juneau
+A. Annapolis
+B. Providence
+C. Topeka
 D. Juneau
 
-2. What is the capital of Utah?
+3. What is the capital of Utah?
 Anskey: Salt Lake City
-A. Boise
-B. Trenton
-C. Salt Lake City
-D. Annapolis
+A. Honolulu
+B. Salt Lake City
+C. Lansing
+D. Montpelier
 
-3. What is the capital of South Carolina?
-Anskey: Columbia
-A. Boise
-B. Columbia
-C. Little Rock
-D. Olympia
+4. What is the capital of Montana?
+Anskey: Helena
+A. Lincoln
+B. Richmond
+C. Helena
+D. Honolulu
 
-4. What is the capital of Pennsylvania?
-Anskey: Harrisburg
-A. Charleston
-B. Albany
-C. Baton Rouge
+5. What is the capital of Georgia?
+Anskey: Atlanta
+A. Olympia
+B. Concord
+C. Atlanta
+D. Providence
+
+6. What is the capital of North Carolina?
+Anskey: Raleigh
+A. Columbia
+B. Atlanta
+C. Denver
+D. Raleigh
+
+7. What is the capital of Wyoming?
+Anskey: Cheyenne
+A. Oklahoma City
+B. Cheyenne
+C. Concord
+D. Hartford
+
+8. What is the capital of Delaware?
+Anskey: Dover
+A. Albany
+B. Charleston
+C. Dover
+D. Columbia
+
+9. What is the capital of Alabama?
+Anskey: Montgomery
+A. Topeka
+B. Des Moines
+C. Juneau
+D. Montgomery
+
+10. What is the capital of Colorado?
+Anskey: Denver
+A. Columbus
+B. Denver
+C. Raleigh
 D. Harrisburg
 
-5. What is the capital of Iowa?
-Anskey: Des Moines
-A. Indianapolis
-B. Little Rock
-C. Des Moines
-D. Nashville
+11. What is the capital of Nevada?
+Anskey: Carson City
+A. Columbia
+B. Phoenix
+C. Carson City
+D. Helena
 
-6. What is the capital of Delaware?
-Anskey: Dover
-A. Trenton
-B. Lincoln
-C. Dover
-D. Dover
+12. What is the capital of Maryland?
+Anskey: Annapolis
+A. Annapolis
+B. Charleston
+C. Little Rock
+D. Concord
 
-7. What is the capital of Montana?
-Anskey: Helena
-A. Harrisburg
-B. Helena
-C. Montgomery
-D. Santa Fe
-
-8. What is the capital of Virginia?
-Anskey: Richmond
-A. Salem
-B. Annapolis
-C. Salem
-D. Richmond
-
-9. What is the capital of New Jersey?
+13. What is the capital of New Jersey?
 Anskey: Trenton
-A. Juneau
-B. Annapolis
-C. Saint Paul
+A. Saint Paul
+B. Harrisburg
+C. Albany
 D. Trenton
 
-10. What is the capital of Oklahoma?
-Anskey: Oklahoma City
+14. What is the capital of Massachusetts?
+Anskey: Boston
+A. Madison
+B. Boston
+C. Providence
+D. Harrisburg
+
+15. What is the capital of South Dakota?
+Anskey: Pierre
 A. Jefferson City
-B. Oklahoma City
-C. Boston
-D. Carson City
+B. Pierre
+C. Bismarck
+D. Olympia
 
-11. What is the capital of Missouri?
-Anskey: Jefferson City
-A. Columbia
+16. What is the capital of Idaho?
+Anskey: Boise
+A. Pierre
 B. Albany
-C. Charleston
-D. Jefferson City
-
-12. What is the capital of Florida?
-Anskey: Tallahassee
-A. Tallahassee
-B. Indianapolis
-C. Phoenix
-D. Lansing
-
-13. What is the capital of Alaska?
-Anskey: Juneau
-A. Lincoln
-B. Augusta
-C. Juneau
+C. Carson City
 D. Boise
 
-14. What is the capital of Maine?
-Anskey: Augusta
-A. Springfield
-B. Augusta
-C. Atlanta
-D. Saint Paul
-
-15. What is the capital of California?
-Anskey: Sacramento
-A. Springfield
-B. Montgomery
-C. Lansing
-D. Sacramento
-
-16. What is the capital of Alabama?
-Anskey: Montgomery
-A. Montgomery
-B. Montpelier
-C. Cheyenne
-D. Salt Lake City
-
-17. What is the capital of Arkansas?
-Anskey: Little Rock
-A. Lincoln
+17. What is the capital of Oregon?
+Anskey: Salem
+A. Columbus
 B. Salem
-C. Oklahoma City
-D. Little Rock
+C. Tallahassee
+D. Bismarck
 
-18. What is the capital of Colorado?
-Anskey: Denver
-A. Santa Fe
-B. Oklahoma City
-C. Denver
-D. Lincoln
+18. What is the capital of Tennessee?
+Anskey: Nashville
+A. Cheyenne
+B. Nashville
+C. Madison
+D. Juneau
 
-19. What is the capital of Maryland?
-Anskey: Annapolis
-A. Columbus
-B. Olympia
-C. Columbus
-D. Annapolis
+19. What is the capital of Vermont?
+Anskey: Montpelier
+A. Honolulu
+B. Montpelier
+C. Santa Fe
+D. Harrisburg
 
-20. What is the capital of Ohio?
-Anskey: Columbus
-A. Columbus
-B. Columbus
-C. Carson City
-D. Montpelier
+20. What is the capital of Florida?
+Anskey: Tallahassee
+A. Lincoln
+B. Annapolis
+C. Tallahassee
+D. Indianapolis
 
 21. What is the capital of Minnesota?
 Anskey: Saint Paul
-A. Saint Paul
-B. Helena
-C. Providence
-D. Carson City
+A. Little Rock
+B. Harrisburg
+C. Saint Paul
+D. Helena
 
-22. What is the capital of Nebraska?
-Anskey: Lincoln
-A. Richmond
-B. Lincoln
-C. Lincoln
-D. Pierre
-
-23. What is the capital of Kentucky?
+22. What is the capital of Kentucky?
 Anskey: Frankfort
-A. Nashville
-B. Frankfort
-C. Columbia
-D. Montgomery
+A. Concord
+B. Carson City
+C. Frankfort
+D. Santa Fe
 
-24. What is the capital of Connecticut?
-Anskey: Hartford
-A. Olympia
-B. Jackson
-C. Honolulu
-D. Hartford
-
-25. What is the capital of Texas?
-Anskey: Austin
-A. Austin
-B. Columbus
-C. Carson City
-D. Augusta
-
-26. What is the capital of Wisconsin?
-Anskey: Madison
-A. Jefferson City
-B. Madison
-C. Tallahassee
-D. Montgomery
-
-27. What is the capital of Mississippi?
-Anskey: Jackson
-A. Jackson
-B. Charleston
+23. What is the capital of New York?
+Anskey: Albany
+A. Sacramento
+B. Raleigh
 C. Albany
-D. Topeka
+D. Honolulu
 
-28. What is the capital of Idaho?
-Anskey: Boise
-A. Lincoln
-B. Boise
-C. Bismarck
-D. Des Moines
-
-29. What is the capital of Wyoming?
-Anskey: Cheyenne
-A. Cheyenne
-B. Tallahassee
-C. Hartford
-D. Bismarck
-
-30. What is the capital of Washington?
-Anskey: Olympia
-A. Montgomery
-B. Concord
-C. Olympia
-D. Carson City
-
-31. What is the capital of Arizona?
-Anskey: Phoenix
-A. Harrisburg
-B. Montgomery
-C. Indianapolis
-D. Phoenix
-
-32. What is the capital of New Hampshire?
-Anskey: Concord
-A. Lincoln
-B. Annapolis
-C. Phoenix
-D. Concord
-
-33. What is the capital of Louisiana?
+24. What is the capital of Louisiana?
 Anskey: Baton Rouge
 A. Baton Rouge
-B. Saint Paul
-C. Columbus
-D. Salem
+B. Augusta
+C. Charleston
+D. Columbus
 
-34. What is the capital of Hawaii?
+25. What is the capital of Hawaii?
 Anskey: Honolulu
-A. Tallahassee
-B. Honolulu
+A. Lincoln
+B. Helena
+C. Atlanta
+D. Honolulu
+
+26. What is the capital of Maine?
+Anskey: Augusta
+A. Augusta
+B. Albany
 C. Montpelier
-D. Sacramento
+D. Nashville
 
-35. What is the capital of South Dakota?
-Anskey: Pierre
-A. Bismarck
-B. Raleigh
-C. Sacramento
-D. Pierre
-
-36. What is the capital of Massachusetts?
-Anskey: Boston
-A. Helena
-B. Columbia
-C. Providence
-D. Boston
-
-37. What is the capital of New Mexico?
-Anskey: Santa Fe
-A. Indianapolis
-B. Santa Fe
-C. Hartford
+27. What is the capital of Michigan?
+Anskey: Lansing
+A. Lansing
+B. Columbus
+C. Cheyenne
 D. Topeka
 
-38. What is the capital of Nevada?
-Anskey: Carson City
-A. Columbia
-B. Carson City
-C. Honolulu
-D. Atlanta
-
-39. What is the capital of Oregon?
-Anskey: Salem
-A. Santa Fe
-B. Salem
-C. Baton Rouge
-D. Sacramento
-
-40. What is the capital of Illinois?
-Anskey: Springfield
-A. Springfield
-B. Bismarck
-C. Montpelier
-D. Frankfort
-
-41. What is the capital of Vermont?
-Anskey: Montpelier
-A. Columbus
-B. Montpelier
-C. Sacramento
-D. Cheyenne
-
-42. What is the capital of Michigan?
-Anskey: Lansing
-A. Raleigh
-B. Jefferson City
-C. Austin
-D. Lansing
-
-43. What is the capital of Kansas?
-Anskey: Topeka
-A. Santa Fe
-B. Topeka
-C. Salt Lake City
+28. What is the capital of Mississippi?
+Anskey: Jackson
+A. Augusta
+B. Harrisburg
+C. Montgomery
 D. Jackson
 
-44. What is the capital of Rhode Island?
-Anskey: Providence
-A. Montgomery
-B. Providence
-C. Lansing
-D. Providence
-
-45. What is the capital of Georgia?
-Anskey: Atlanta
-A. Atlanta
-B. Lansing
-C. Albany
-D. Lincoln
-
-46. What is the capital of North Carolina?
-Anskey: Raleigh
-A. Juneau
-B. Raleigh
+29. What is the capital of Missouri?
+Anskey: Jefferson City
+A. Bismarck
+B. Jefferson City
 C. Pierre
-D. Annapolis
+D. Augusta
 
-47. What is the capital of North Dakota?
+30. What is the capital of North Dakota?
 Anskey: Bismarck
-A. Albany
-B. Pierre
-C. Columbia
-D. Bismarck
+A. Raleigh
+B. Phoenix
+C. Bismarck
+D. Dover
 
-48. What is the capital of Tennessee?
-Anskey: Nashville
-A. Trenton
-B. Baton Rouge
-C. Nashville
+31. What is the capital of Iowa?
+Anskey: Des Moines
+A. Des Moines
+B. Annapolis
+C. Oklahoma City
+D. Madison
+
+32. What is the capital of Connecticut?
+Anskey: Hartford
+A. Atlanta
+B. Hartford
+C. Lansing
+D. Montpelier
+
+33. What is the capital of Arizona?
+Anskey: Phoenix
+A. Nashville
+B. Pierre
+C. Annapolis
 D. Phoenix
 
-49. What is the capital of WestVirginia?
-Anskey: Charleston
-A. Austin
-B. Oklahoma City
-C. Columbus
-D. Charleston
+34. What is the capital of California?
+Anskey: Sacramento
+A. Saint Paul
+B. Sacramento
+C. Albany
+D. Tallahassee
 
-50. What is the capital of Indiana?
+35. What is the capital of Ohio?
+Anskey: Columbus
+A. Saint Paul
+B. Annapolis
+C. Phoenix
+D. Columbus
+
+36. What is the capital of New Hampshire?
+Anskey: Concord
+A. Bismarck
+B. Concord
+C. Saint Paul
+D. Dover
+
+37. What is the capital of Indiana?
 Anskey: Indianapolis
-A. Sacramento
+A. Indianapolis
+B. Columbus
+C. Olympia
+D. Lansing
+
+38. What is the capital of Washington?
+Anskey: Olympia
+A. Harrisburg
+B. Austin
+C. Salem
+D. Olympia
+
+39. What is the capital of Kansas?
+Anskey: Topeka
+A. Charleston
+B. Topeka
+C. Juneau
+D. Columbia
+
+40. What is the capital of Oklahoma?
+Anskey: Oklahoma City
+A. Lansing
+B. Boston
+C. Salem
+D. Oklahoma City
+
+41. What is the capital of Nebraska?
+Anskey: Lincoln
+A. Hartford
+B. Lincoln
+C. Cheyenne
+D. Olympia
+
+42. What is the capital of New Mexico?
+Anskey: Santa Fe
+A. Lincoln
+B. Boise
+C. Santa Fe
+D. Columbus
+
+43. What is the capital of WestVirginia?
+Anskey: Charleston
+A. Boise
 B. Frankfort
-C. Nashville
-D. Indianapolis
+C. Charleston
+D. Albany
+
+44. What is the capital of Pennsylvania?
+Anskey: Harrisburg
+A. Harrisburg
+B. Concord
+C. Little Rock
+D. Richmond
+
+45. What is the capital of Rhode Island?
+Anskey: Providence
+A. Concord
+B. Madison
+C. Cheyenne
+D. Providence
+
+46. What is the capital of Arkansas?
+Anskey: Little Rock
+A. Little Rock
+B. Nashville
+C. Cheyenne
+D. Lincoln
+
+47. What is the capital of South Carolina?
+Anskey: Columbia
+A. Charleston
+B. Baton Rouge
+C. Atlanta
+D. Columbia
+
+48. What is the capital of Wisconsin?
+Anskey: Madison
+A. Madison
+B. Lansing
+C. Concord
+D. Jefferson City
+
+49. What is the capital of Virginia?
+Anskey: Richmond
+A. Montgomery
+B. Baton Rouge
+C. Richmond
+D. Frankfort
+
+50. What is the capital of Illinois?
+Anskey: Springfield
+A. Concord
+B. Juneau
+C. Springfield
+D. Santa Fe

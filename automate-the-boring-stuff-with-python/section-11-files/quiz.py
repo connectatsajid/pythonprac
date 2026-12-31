@@ -72,23 +72,22 @@ for quiz_num in range(35):
         random.shuffle(capital)
         f.write("Name:\n\nDate:\n\nPeriod:\n\n")
         f.write(f"State Capitals Quiz (Form {quiz_num+1})".center(80))
+        # Generate 50 questions, for 35 different sequences
         for i in range(len(states)):
-            options = [
-                capital[random.randint(0, 49)],
-                capital[random.randint(0, 49)],
-                capital[random.randint(0, 49)],
-                capitals[states[i]],
-            ]
-            random.shuffle(options)
+            ans_pool = capital.copy()
+            op_ans = capitals[states[i]]
+            ans_pool.remove(op_ans)
+            op_wrong = random.sample(ans_pool, 3)
+            op_wrong.append(op_ans)
+            random.shuffle(op_wrong)
+            # write questions
             f.write(
                 f"\n{i+1}. What is the capital of {states[i]}?\nAnskey: {capitals[states[i]]}"
             )
-            f.write(f"\nA. {options[0]}")
-            f.write(f"\nB. {options[1]}")
-            f.write(f"\nC. {options[2]}")
-            f.write(f"\nD. {options[3]}\n")
-            for op in options:
-                if op == capitals[states[i]]:
-                    af.write(
-                        f"{i+1}. {"ABCD"[options.index(op)]} ({capitals[states[i]]})\n"
-                    )
+            # write options
+            f.write(f"\nA. {op_wrong[0]}")
+            f.write(f"\nB. {op_wrong[1]}")
+            f.write(f"\nC. {op_wrong[2]}")
+            f.write(f"\nD. {op_wrong[3]}\n")
+            # Write an answer key
+            af.write(f"{i+1}. ({"ABCD"[op_wrong.index(op_ans)]}. {op_ans})\n")
